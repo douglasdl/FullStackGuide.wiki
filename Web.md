@@ -1,1 +1,17 @@
 # Web
+
+## Create a new Project
+Create React App
+```sh
+npx create-react-app
+```
+
+Vite
+```sh
+npm create vite@latest --npm
+```
+
+Next.js
+```sh
+npx create-next-app@latest --use-npm
+```

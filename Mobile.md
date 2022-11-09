@@ -7,10 +7,10 @@ npx create-expo-app mobile
 
 ## Expo Build
 * assets
-> adaptive-icon.png
-> icon.png
-> favicon.png
-> splash.png
+  * adaptive-icon.png
+  * icon.png
+  * favicon.png
+  * splash.png
 
 app.json
 ```sh

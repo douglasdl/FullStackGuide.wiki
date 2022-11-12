@@ -21,6 +21,31 @@ Start the project to automatically install the Typescript dependencies (typescri
 npx expo start
 ```
 
+## Web Compatibility Dependencies
+```sh
+npx expo install react-dom react-native-web @expo/webpack-config
+```
+
+## Expo Dependencies
+```sh
+npx expo install expo-font @expo-google-fonts/roboto
+npx expo install react-native-svg
+npx expo install react-native-screens 
+npx expo install react-native-safe-area-context
+npx expo install @react-native-async-storage/async-storage
+```
+
+## Dependencies
+```sh
+npm i styled-components
+```
+
+Development Dependencies
+```sh
+npm i @types/styled-components-react-native -D
+```
+
+
 ## Expo Build
 * assets
   * adaptive-icon.png
@@ -79,25 +104,6 @@ app.json
 
 ```
 
-## Web Compatibility Dependencies
-```sh
-npx expo install react-dom react-native-web @expo/webpack-config
-```
-
-## Expo Dependencies
-```sh
-
-```
-
-## Dependencies
-```sh
-
-```
-
-Development Dependencies
-```sh
-
-```
 
 ## Expo Build (iOS)
 

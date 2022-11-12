@@ -1,8 +1,24 @@
 # Mobile
 
-Create Expo App
+## Create Expo App
 ```sh
 npx create-expo-app mobile
+```
+
+## Add Typescript
+Create the Typescript configuration file:
+```sh
+touch tsconfig.json
+```
+
+Rename the App.js file to App.tsx:
+```sh
+mv App.js App.tsx
+```
+
+Start the project to automatically install the Typescript dependencies (typescript, @types/react, @types/react-native):
+```sh
+npx expo start
 ```
 
 ## Expo Build
@@ -63,6 +79,25 @@ app.json
 
 ```
 
+## Web Compatibility Dependencies
+```sh
+npx expo install react-dom react-native-web @expo/webpack-config
+```
+
+## Expo Dependencies
+```sh
+
+```
+
+## Dependencies
+```sh
+
+```
+
+Development Dependencies
+```sh
+
+```
 
 ## Expo Build (iOS)
 

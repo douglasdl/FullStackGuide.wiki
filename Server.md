@@ -16,7 +16,7 @@
   * database
   * middlewares
   * modules
-  * routes
+  * routes.ts
   * server.ts
 * .env
 * .gitignore

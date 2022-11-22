@@ -41,6 +41,9 @@ npx expo install expo-screen-orientation
 npm i styled-components
 npm i react-native-responsive-fontsize
 npm i react-router-dom
+npm i @react-navigation/native
+npm i @react-navigation/native-stack
+npm i phosphor-react-native
 ```
 
 Development Dependencies

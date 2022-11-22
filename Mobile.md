@@ -39,6 +39,7 @@ npx expo install expo-screen-orientation
 ## Dependencies
 ```sh
 npm i styled-components
+npm i react-native-responsive-fontsize
 ```
 
 Development Dependencies

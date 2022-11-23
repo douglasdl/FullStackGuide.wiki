@@ -33,27 +33,19 @@ npx expo install react-native-svg
 npx expo install react-native-screens 
 npx expo install react-native-safe-area-context
 npx expo install @react-native-async-storage/async-storage
-npx expo install expo-screen-orientation
 ```
 
 ## Dependencies
 ```sh
 npm i styled-components
-npm i react-native-responsive-fontsize
-npm i react-router-dom
-npm i @react-navigation/native
-npm i @react-navigation/native-stack
-npm i phosphor-react-native
 ```
 
 Development Dependencies
 ```sh
 npm i @types/styled-components-react-native -D
+npm i babel-plugin-module-resolver -D
 ```
 
-
-## Folders Structure
-src
 
 ## Expo Build
 * assets

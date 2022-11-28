@@ -11,6 +11,11 @@ Use Node LTS:
 nvm use 16.18.1
 ```
 
+Set Default Node Version:
+```sh
+nvm alias default v16.18.1
+```
+
 Create the project:
 ```sh
 npm init -y
@@ -20,6 +25,8 @@ Install dependencies:
 npm install express
 npm install cors
 npm install @prisma/client
+npm install zod
+npm install ioredis
 ```
 
 Install development dependencies:
@@ -29,12 +36,15 @@ npm install @types/express -D
 npm install @types/cors -D
 npm install ts-node-dev -D
 npm install prisma -D
+npm install --save-dev @types/node
+```
+
+```sh
 npx prisma init
 npx prisma init -h
 npx prisma init --datasource-provider SQLite
 npx prisma migrate dev
 npx prisma studio
-npm install zod
 ```
 
 Create the tsconfig.json file:

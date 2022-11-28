@@ -65,7 +65,10 @@ npx tsc --init
   * database
   * middlewares
   * modules
-  * routes.ts
+  * routes
+    * index.ts
+    * xxx.routes.ts
+    * yyy.routes.ts
   * server.ts
 * .env
 * .gitignore

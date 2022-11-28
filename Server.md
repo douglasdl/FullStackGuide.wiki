@@ -27,6 +27,7 @@ npm install cors
 npm install @prisma/client
 npm install zod
 npm install ioredis
+npm install ip
 ```
 
 Install development dependencies:

@@ -28,6 +28,7 @@ npm install @prisma/client
 npm install zod
 npm install ioredis
 npm install ip
+npm install uuid
 ```
 
 Install development dependencies:
@@ -38,6 +39,7 @@ npm install @types/cors -D
 npm install ts-node-dev -D
 npm install prisma -D
 npm install --save-dev @types/node
+npm install @types/uuid -D
 ```
 
 ```sh

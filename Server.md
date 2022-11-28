@@ -1,7 +1,46 @@
 # Server
 
 ## Create the project
+Check installed Node.js version:
+```sh
+nvm ls
+```
 
+Use Node LTS:
+```sh
+nvm use 16.18.1
+```
+
+Create the project:
+```sh
+npm init -y
+```
+Install dependencies:
+```sh
+npm install express
+npm install cors
+npm install @prisma/client
+```
+
+Install development dependencies:
+```sh
+npm install typescript -D
+npm install @types/express -D
+npm install @types/cors -D
+npm install ts-node-dev -D
+npm install prisma -D
+npx prisma init
+npx prisma init -h
+npx prisma init --datasource-provider SQLite
+npx prisma migrate dev
+npx prisma studio
+npm install zod
+```
+
+Create the tsconfig.json file:
+```sh
+npx tsc --init
+```
 
 ## Folders structure
 

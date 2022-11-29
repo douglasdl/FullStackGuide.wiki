@@ -15,3 +15,13 @@ Next.js
 ```sh
 npx create-next-app@latest --use-npm
 ```
+
+Install Dependencies:
+```sh
+npm install axios
+```
+
+Install Development Dependencies:
+```sh
+
+```

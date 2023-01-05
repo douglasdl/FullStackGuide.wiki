@@ -4,6 +4,10 @@
 ```sh
 npx create-expo-app mobile
 ```
+or
+```sh
+npx create-expo-app mobile --template
+```
 
 ## Add Typescript
 Create the Typescript configuration file:

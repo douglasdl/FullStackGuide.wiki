@@ -20,6 +20,26 @@ Create the project:
 ```sh
 npm init -y
 ```
+
+### Choose one Framework:
+* Express
+* Fastify
+
+### Choose one ORM:
+* [Prisma](https://www.prisma.io/)
+* [Apollo](https://www.prisma.io/apollo)
+* [AWS AppSync]()
+* [Hasura]()
+* [TypeORM]() 
+* [Mongoose]()
+* [Sequelize]()
+* [Zscaler]()
+* [Dome9]()
+
+### Choose one Database:
+* SQL (mySQL, Maria DB, SQLite, PostgreSQL)
+* No SQL (Mongo DB, redis)
+
 Install dependencies:
 ```sh
 npm install express
@@ -29,6 +49,7 @@ npm install zod
 npm install ioredis
 npm install ip
 npm install uuid
+npm install fastify
 ```
 
 Install development dependencies:

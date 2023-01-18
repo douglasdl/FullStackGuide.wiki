@@ -20,6 +20,8 @@ npx create-next-app@latest --use-npm
 
 Install Dependencies:
 ```sh
+npm i styled-components
+npm i @types/styled-components -D
 npm install axios
 ```
 

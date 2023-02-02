@@ -8,9 +8,11 @@ Create React App
 npx create-react-app
 ```
 
-Vite
+[Vite](https://vitejs.dev/)
 ```sh
-npm create vite@latest --npm
+npm create vite@latest
+#or
+npm create vite@latest web -- --template react-ts
 ```
 
 Next.js

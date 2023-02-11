@@ -112,6 +112,8 @@ npx expo install react-native-screens
 npx expo install react-native-safe-area-context
 npx expo install react-native-safe-area-context@3.3.2
 npx expo install @react-native-async-storage/async-storage
+npx expo install expo-image-picker
+npx expo install expo-file-system
 ```
 
 ## Dependencies
@@ -119,6 +121,12 @@ npx expo install @react-native-async-storage/async-storage
 npm i styled-components
 npm i native-base
 npm i react-native-responsive-fontsize
+npm i @react-navigation/native
+npm i @react-navigation/native-stack
+npm i @react-navigation/bottom-tabs
+npm i react-hook-form
+npm i @hookform/resolvers yup
+npm i axios
 ```
 
 Development Dependencies

@@ -30,6 +30,79 @@ npx expo start
 npx expo install react-dom react-native-web @expo/webpack-config
 ```
 
+## Use alias for the folders path
+Install the [babel-plugin-module-resolver](https://github.com/tleunen/babel-plugin-module-resolver/blob/master/DOCS.md) development dependency:
+```sh
+npm install --save-dev babel-plugin-module-resolver
+```
+
+Edit the file babel.config.js to the the plugins after the (presets: ['babel-preset-expo'], line):
+```js
+plugins: [
+	[
+		'module-resolver',
+		{
+		root: ['./src'],
+		alias: {
+			'@dtos': './src/dtos',
+			'@assets': './src/assets',
+			'@components': './src/components',
+			'@screens': './src/screens',
+			'@storage': './src/storage',
+			'@utils': './src/utils',
+			'@services': './src/services',
+			'@hooks': './src/hooks',
+			'@contexts': './src/contexts',
+			'@routes': './src/routes'
+		}
+		},
+	],
+],
+```
+
+Update the tsconfig.json to be like this:
+```json
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+		"strict": true,
+		"baseUrl": "./",
+		"paths": {
+			"@dtos/*": [
+				"src/dtos/*"
+			],
+			"@assets/*": [
+				"./src/assets/*"
+			],
+			"@components/*": [
+				"./src/components/*"
+			],
+			"@screens/*": [
+				"./src/screens/*"
+			],
+			"@storage/*": [
+				"./src/storage/*"
+			],
+			"@utils/*": [
+				"./src/utils/*"
+			],
+			"@services/*": [
+				"./src/services/*"
+			],
+			"@hooks/*": [
+				"./src/hooks/*"
+			],
+			"@contexts/*": [
+				"./src/contexts/*"
+			],
+			"@routes/*": [
+				"./src/routes/*"
+			]
+		}
+	}
+}
+```
+
 ## Expo Dependencies
 ```sh
 npx expo install expo-font @expo-google-fonts/roboto

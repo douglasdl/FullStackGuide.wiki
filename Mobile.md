@@ -115,6 +115,7 @@ npx expo install @react-native-async-storage/async-storage
 ## Dependencies
 ```sh
 npm i styled-components
+npm i react-native-responsive-fontsize
 ```
 
 Development Dependencies

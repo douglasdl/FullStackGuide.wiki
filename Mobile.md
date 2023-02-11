@@ -107,14 +107,17 @@ Update the tsconfig.json to be like this:
 ```sh
 npx expo install expo-font @expo-google-fonts/roboto
 npx expo install react-native-svg
+npx expo install react-native-svg@12.1.1
 npx expo install react-native-screens 
 npx expo install react-native-safe-area-context
+npx expo install react-native-safe-area-context@3.3.2
 npx expo install @react-native-async-storage/async-storage
 ```
 
 ## Dependencies
 ```sh
 npm i styled-components
+npm i native-base
 npm i react-native-responsive-fontsize
 ```
 
@@ -122,8 +125,31 @@ Development Dependencies
 ```sh
 npm i @types/styled-components-react-native -D
 npm i babel-plugin-module-resolver -D
+npm i react-native-svg-transformer -D
 ```
 
+Create the file metro.config.js as follows:
+```js
+const { getDefaultConfig } = require("expo/metro-config");
+
+module.exports = (() => {
+  const config = getDefaultConfig(__dirname);
+
+  const { transformer, resolver } = config;
+
+  config.transformer = {
+    ...transformer,
+    babelTransformerPath: require.resolve("react-native-svg-transformer"),
+  };
+  config.resolver = {
+    ...resolver,
+    assetExts: resolver.assetExts.filter((ext) => ext !== "svg"),
+    sourceExts: [...resolver.sourceExts, "svg"],
+  };
+
+  return config;
+})();
+```
 
 ## Expo Build
 * assets

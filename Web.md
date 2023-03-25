@@ -24,14 +24,22 @@ npx create-next-app@latest --use-npm
 npx create-next-app@latest nextjs-blog --use-npm --example "https://github.com/vercel/next-learn/tree/master/basics/learn-starter"
 ```
 
+[Gatsby](https://www.gatsbyjs.com/docs/)
+```sh
+npm init gatsby
+#or
+npm init gatsby -- -y -ts my-site-name
+cd my-site-name
+npm run develop
+```
+
 Install Dependencies:
 ```sh
 npm i styled-components
-npm i @types/styled-components -D
 npm install axios
 ```
 
 Install Development Dependencies:
 ```sh
-
+npm i @types/styled-components -D
 ```

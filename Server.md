@@ -100,3 +100,19 @@ npx tsc --init
 * package.json
 * README.md
 * tsconfig.json
+
+
+# [Nest.js](https://docs.nestjs.com/)
+
+## Create the Project (Select npm):
+```sh
+npm i -g @nestjs/cli
+nest new project-name
+# or
+nest new project-name --strict
+```
+
+Start the Server:
+```sh
+npm run start:dev
+```

@@ -1,5 +1,10 @@
 # Mobile
 
+## Create Expo App with Native Base
+```sh
+expo init mobile --template @native-base/expo-template-typescript
+```
+
 ## Create Expo App
 ```sh
 npx create-expo-app mobile

@@ -59,8 +59,9 @@ npm install @types/express -D
 npm install @types/cors -D
 npm install ts-node-dev -D
 npm install tsx -D
+npm install tsup -D
 npm install prisma -D
-npm install --save-dev @types/node
+npm install @types/node -D
 npm install @types/uuid -D
 ```
 

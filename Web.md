@@ -37,9 +37,13 @@ Install Dependencies:
 ```sh
 npm i styled-components
 npm install axios
+
 ```
 
 Install Development Dependencies:
 ```sh
 npm i @types/styled-components -D
+npm install -D tailwindcss postcss autoprefixer
+npm install @tailwindcss/forms
+npx tailwindcss init
 ```

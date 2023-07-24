@@ -123,6 +123,7 @@ npx expo install expo-file-system
 
 ## Dependencies
 ```sh
+npm i nativewind
 npm i styled-components
 npm i native-base
 npm i react-native-responsive-fontsize
@@ -136,6 +137,7 @@ npm i axios
 
 Development Dependencies
 ```sh
+npm i tailwindcss -D
 npm i @types/styled-components-react-native -D
 npm i babel-plugin-module-resolver -D
 npm i react-native-svg-transformer -D

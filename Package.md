@@ -218,4 +218,6 @@ registry=https://registry.npmjs.org/
 16. Publish the library:
 ```sh
 npm publish
+// or
+npm publish --access=public
 ```

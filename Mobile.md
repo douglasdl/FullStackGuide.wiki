@@ -170,6 +170,11 @@ module.exports = (() => {
 })();
 ```
 
+Create the tailwind.config.js:
+```sh
+npx tailwindcss init
+```
+
 ## Expo Build
 * assets
   * adaptive-icon.png

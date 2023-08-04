@@ -13,10 +13,6 @@ or
 ```sh
 npx create-expo-app mobile --template
 ```
-or with Bare workflow:
-```sh
-npx create-expo-app --template bare-minimum
-```
 
 ## Add Typescript
 Create the Typescript configuration file:
@@ -170,7 +166,7 @@ module.exports = (() => {
 })();
 ```
 
-Create the tailwind.config.js:
+Setup Tailwind CSS:
 ```sh
 npx tailwindcss init
 ```

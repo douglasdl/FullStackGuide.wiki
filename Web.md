@@ -33,6 +33,13 @@ cd my-site-name
 npm run develop
 ```
 
+[Preact + Vite](https://preactjs.com/)
+```sh
+npm init preact
+cd web
+npm run dev
+```
+
 Install Dependencies:
 ```sh
 npm i styled-components

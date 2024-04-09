@@ -232,5 +232,9 @@ app.json
 
 ## Expo Build (iOS)
 
+Install the dependencies:
+```sh
+npm i
+```
 
 ## Expo Build (Android) 

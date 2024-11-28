@@ -1,5 +1,23 @@
 # Web
 
+| Web Language / Framework              | [Vite](https://vite.dev) |   |
+|---------------------------------------|--------------------------|---|
+| Vanilla                               | JS / TS                  |   |
+| [React](https://react.dev/)           | JS / TS                  |   |
+| [Preact](https://preactjs.com/)       | JS / TS                  |   |
+| [Vue](https://vuejs.org/)             | JS / TS                  |   |
+| [Lit](https://lit.dev/)               | JS / TS                  |   |
+| [Svelte](https://svelte.dev/)         | JS / TS                  |   |
+| [Angular](https://angularjs.org/)     | -                        |   |
+| [Ember](https://emberjs.com/)         | -                        |   |
+| [Solid](https://www.solidjs.com/)     | JS / TS                  |   |
+| [Qwik](https://qwik.dev/)             | JS / TS                  |   |
+| [Backbone](https://backbonejs.org/)   | -                        |   |
+| [Elm](https://elm-lang.org/)          | -                        |   |
+| [Inferno](https://www.infernojs.org/) | -                        |   |
+| [Nue](https://nuejs.org/)             | -                        |   |
+|                                       |                          |   |
+
 - [Create App Dev](https://createapp.dev/): Create initial project structures.
 
 ## Create a new Project

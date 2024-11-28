@@ -1,5 +1,13 @@
 # Server
 
+## Choose one Package Manager:
+| Package Manager                 | Install                  | Add/Update a Dependency   | Upgrade           | Run                       | Uninstall                                               | Dynamic Package Execution |
+|---------------------------------|--------------------------|---------------------------|-------------------|---------------------------|---------------------------------------------------------|---------------------------|
+| [Yarn](https://yarnpkg.com/)    | yarn yarn install        | yarn add                  | yarn up           | yarn <cmd> yarn run <cmd> | yarn remove                                             | yarn dlx                  |
+| Npm                             | npm intall npm i npm add | npm install npm i npm add | npm update npm up | npm run <cmd>             | npm uninstall npm unlink npm remove npm rm npm r npm un | npx                       |
+| [pNpm](https://pnpm.io/)        | pnpm install pnpm i      | pnpm add <pkg>            | pnpm up           | pnpm <cmd>                | pnpm remove pnpm rm pnpm uninstall pnpm un              | pnpm dlx                  |
+| [bun](bun --bunhttps://bun.sh/) | bun install              | bun add <pkg>             | bun update        | bun run <cmd>             | bun remove                                              | bunx --bun                |
+
 ## Create the project
 Check installed [Node.js version](https://nodejs.org/en/about/previous-releases):
 ```sh
@@ -42,7 +50,7 @@ npm init -y
 | [Express](https://expressjs.com/) | [Sails](https://sailsjs.com/)   | [Meteor](https://www.meteor.com/)   | [Nest](https://nestjs.com/)      |
 | [Fastify](https://fastify.dev/)   | [Strapi](https://strapi.io/)    | [Feathers](https://feathersjs.com/) | [Loopback](https://loopback.io/) |
 | [Koa](https://koajs.com/)         | [Adonis](https://adonisjs.com/) | -                                   | [Restify](http://restify.com/)   |
-| [Hapi](https://hapi.dev/)         | -                               | -                                   | -                                |
+| [Hapi](https://hapi.dev/)         | [Ember](https://emberjs.com/)   | -                                   | -                                |
 
 ### Choose one ORM:
 * [Prisma](https://www.prisma.io/)

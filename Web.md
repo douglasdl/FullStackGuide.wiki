@@ -54,3 +54,6 @@ npm install -D tailwindcss postcss autoprefixer
 npm install @tailwindcss/forms
 npx tailwindcss init
 ```
+
+### Elixir Frameworks:
+- [Phoenix](https://www.phoenixframework.org/)

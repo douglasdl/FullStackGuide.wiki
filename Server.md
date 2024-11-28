@@ -1,22 +1,36 @@
 # Server
 
 ## Create the project
-Check installed Node.js version:
+Check installed [Node.js version](https://nodejs.org/en/about/previous-releases):
 ```sh
 nvm ls
 ```
 
+Install the Node LTS:
+```sh
+nvm install 18
+# or
+nvm install 20
+# or 
+nvm install 22
+```
+
+
 Use Node LTS:
 ```sh
-nvm use 16.18.1
+nvm use 18
+# or
+nvm use 20
+# or
+nvm use 22
 ```
 
 Set Default Node Version:
 ```sh
-nvm alias default v16.18.1
+nvm alias default v20
 ```
 
-Create the project:
+Create the project "package.json" file:
 ```sh
 npm init -y
 ```

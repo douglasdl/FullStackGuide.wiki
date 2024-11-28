@@ -146,12 +146,21 @@ npm run start:dev
 ```
 
 ### Clouds
-| Cloud                                                    | IaaS |
-|----------------------------------------------------------|------|
-| [Docker](https://www.docker.com/products/build-cloud/)   |      |
-| [Amazon Web Services - AWS](https://aws.amazon.com)      | ●    |
-| [Digital Ocean](https://www.digitalocean.com/)           |      |
-| [Fly.io](https://fly.io/)                                |      |
-| [CloudFlare](https://www.cloudflare.com/)                |      |
-| [Microsoft Azure](https://azure.microsoft.com)           |      |
-| [Google Cloud Platform - GCP](https://cloud.google.com/) |      |
+| Cloud                                                              | IaaS |
+|--------------------------------------------------------------------|------|
+| [Amazon Web Services - AWS](https://aws.amazon.com)                | ●    |
+| [Docker](https://www.docker.com/products/build-cloud/)             |      |
+| [Google Cloud Platform - GCP](https://cloud.google.com/)           |      |
+| [Microsoft Azure](https://azure.microsoft.com)                     |      |
+| [Digital Ocean](https://www.digitalocean.com/)                     |      |
+| [Fly.io](https://fly.io/)                                          |      |
+| [CloudFlare](https://www.cloudflare.com/)                          |      |
+| [Alibaba Cloud](https://www.alibabacloud.com/)                     |      |
+| [IBM Cloud](https://www.ibm.com/cloud)                             |      |
+| [Salesforce Cloud](https://www.salesforce.com/sales/cloud/)        |      |
+| [Tencent Cloud](https://www.tencentcloud.com/)                     |      |
+| [Oracle Cloud Infrastructure - OCI](https://www.oracle.com/cloud/) |      |
+| [Huawei Cloud](https://www.huaweicloud.com/intl/en-us/)            |      |
+| [Dell Technologies Cloud](https://www.dell.com/en-uk/dt/cloud/)    |      |
+| [Cisco Cloud Solutions](https://www.cisco.com/)                    |      |
+| [Rackspace](https://www.rackspace.com/)                            |      |

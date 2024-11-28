@@ -144,3 +144,14 @@ Start the Server:
 ```sh
 npm run start:dev
 ```
+
+### Clouds
+| Cloud                                                    | IaaS |
+|----------------------------------------------------------|------|
+| [Docker](https://www.docker.com/products/build-cloud/)   |      |
+| [Amazon Web Services - AWS](https://aws.amazon.com)      | ●    |
+| [Digital Ocean](https://www.digitalocean.com/)           |      |
+| [Fly.io](https://fly.io/)                                |      |
+| [CloudFlare](https://www.cloudflare.com/)                |      |
+| [Microsoft Azure](https://azure.microsoft.com)           |      |
+| [Google Cloud Platform - GCP](https://cloud.google.com/) |      |

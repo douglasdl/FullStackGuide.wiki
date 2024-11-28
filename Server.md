@@ -1,12 +1,12 @@
 # Server
 
 ## Choose one Package Manager:
-| Package Manager                 | Install                  | Add/Update a Dependency   | Upgrade           | Run                       | Uninstall                                               | Dynamic Package Execution |
-|---------------------------------|--------------------------|---------------------------|-------------------|---------------------------|---------------------------------------------------------|---------------------------|
-| [Yarn](https://yarnpkg.com/)    | yarn yarn install        | yarn add                  | yarn up           | yarn <cmd> yarn run <cmd> | yarn remove                                             | yarn dlx                  |
-| Npm                             | npm intall npm i npm add | npm install npm i npm add | npm update npm up | npm run <cmd>             | npm uninstall npm unlink npm remove npm rm npm r npm un | npx                       |
-| [pNpm](https://pnpm.io/)        | pnpm install pnpm i      | pnpm add <pkg>            | pnpm up           | pnpm <cmd>                | pnpm remove pnpm rm pnpm uninstall pnpm un              | pnpm dlx                  |
-| [bun](bun --bunhttps://bun.sh/) | bun install              | bun add <pkg>             | bun update        | bun run <cmd>             | bun remove                                              | bunx --bun                |
+| Package Manager               | Install                  | Add/Update a Dependency   | Upgrade           | Run                       | Uninstall                                               | Dynamic Package Execution |
+|-------------------------------|--------------------------|---------------------------|-------------------|---------------------------|---------------------------------------------------------|---------------------------|
+| [Yarn](https://yarnpkg.com/)  | yarn yarn install        | yarn add                  | yarn up           | yarn <cmd> yarn run <cmd> | yarn remove                                             | yarn dlx                  |
+| [npm](https://docs.npmjs.com) | npm intall npm i npm add | npm install npm i npm add | npm update npm up | npm run <cmd>             | npm uninstall npm unlink npm remove npm rm npm r npm un | npx                       |
+| [pNpm](https://pnpm.io/)      | pnpm install pnpm i      | pnpm add <pkg>            | pnpm up           | pnpm <cmd>                | pnpm remove pnpm rm pnpm uninstall pnpm un              | pnpm dlx                  |
+| [bun](https://bun.sh/)        | bun install              | bun add <pkg>             | bun update        | bun run <cmd>             | bun remove                                              | bunx --bun                |
 
 ## Create the project
 Check installed [Node.js version](https://nodejs.org/en/about/previous-releases):

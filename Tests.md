@@ -14,3 +14,15 @@ Create the jest.setup.js file:
 ```sh
 touch jest.setup.js
 ```
+
+| **Test Framework**                           | **React** | **Vue** | **Angular** | **Svelte** | **Solid** | **Node.js** | **Express** | **Next.js** | **Nuxt.js** |
+|----------------------------------------------|-----------|---------|-------------|------------|-----------|-------------|-------------|-------------|-------------|
+| **[MochaJS](https://mochajs.org/)**          | ●         | ●       | ●           | ●          | ●         | ●           | ●           | ●           | ●           |
+| **[Jest](https://jestjs.io/)**               | ●         | ●       | ●           | ●          | ●         | ●           | ●           | ●           | ●           |
+| **[Jasmine](https://jasmine.github.io/)**    | ●         | ●       | ●           | ●          | ●         | ●           | ●           | ●           | ●           |
+| **[Puppeteer](https://pptr.dev/)**           | ●         | ●       | ●           | ●          | ●         | ●           | ●           | ●           | ●           |
+| **[Selenium](https://www.selenium.dev/)**    | ●         | ●       | ●           | ●          | ●         | ●           | ●           | ●           | ●           |
+| **[Playwright](https://playwright.dev/)**    | ●         | ●       | ●           | ●          | ●         | ●           | ●           | ●           | ●           |
+| **[Cypress](https://www.cypress.io/)**       | ●         | ●       | ●           | ●          | ●         | ●           | ●           | ●           | ●           |
+| **[Karma](https://karma-runner.github.io/)** | ●         | ●       | ●           | ●          | ●         | ●           | ●           | ●           | ●           |
+| **[Ava](https://avajs.dev/)**                | ●         | ●       | ●           | ●          | ●         | ●           | ●           | ●           | ●           |

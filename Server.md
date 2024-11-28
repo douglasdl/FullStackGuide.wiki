@@ -22,8 +22,13 @@ npm init -y
 ```
 
 ### Choose one Framework:
-* Express
-* Fastify
+
+| HTTP Server                       | MVC                             | Full-Stack MVC                      | REST API                         |
+|-----------------------------------|---------------------------------|-------------------------------------|----------------------------------|
+| [Express](https://expressjs.com/) | [Sails](https://sailsjs.com/)   | [Meteor](https://www.meteor.com/)   | [Nest](https://nestjs.com/)      |
+| [Fastify](https://fastify.dev/)   | [Strapi](https://strapi.io/)    | [Feathers](https://feathersjs.com/) | [Loopback](https://loopback.io/) |
+| [Koa](https://koajs.com/)         | [Adonis](https://adonisjs.com/) | -                                   | [Restify](http://restify.com/)   |
+| [Hapi](https://hapi.dev/)         | -                               | -                                   | -                                |
 
 ### Choose one ORM:
 * [Prisma](https://www.prisma.io/)

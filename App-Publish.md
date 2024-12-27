@@ -15,6 +15,12 @@ eas login
 eas build:configure
 ```
 
+- Run a build:
+```sh
+eas build --platform all
+```
+
+
 ## Apple App Store
 
 - Run a build:

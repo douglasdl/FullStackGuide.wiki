@@ -145,6 +145,11 @@ Start the Server:
 npm run start:dev
 ```
 
+### API Tests Tools
+- [Insominia](https://insomnia.rest/download)
+- [Postman](https://www.postman.com/)
+- [Hoppscotch](https://hoppscotch.io/)
+
 ### Clouds
 | Cloud                                                              | IaaS |
 |--------------------------------------------------------------------|------|

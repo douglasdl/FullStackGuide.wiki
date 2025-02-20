@@ -50,8 +50,8 @@ npm init -y
 - [tsx](https://tsx.is/)
 
 ### Choose one Compiler
--[tsc](https://github.com/basarat/tsc#readme): deprecated
--[tsup-node](https://tsup.egoist.dev/)
+- [tsc](https://github.com/basarat/tsc#readme): deprecated
+- [tsup-node](https://tsup.egoist.dev/)
 
 ### Choose one Framework:
 

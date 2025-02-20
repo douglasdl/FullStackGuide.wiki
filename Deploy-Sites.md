@@ -1,2 +1,12 @@
-### [Render.com](https://render.com/)
-### [Fly.io](https://fly.io/)
+- [Neon](https://neon.tech): Postgres
+- [Upstash](https://upstash.com/): Redis
+- [Render.com](https://render.com/): Node.js
+- [Fly.io](https://fly.io/)
+- [Vercel](https://vercel.com/)
+- [Supabase](https://supabase.com/): Postgres
+- [Firebase](https://firebase.google.com/)
+- [Prisma Pulse](https://www.prisma.io/pulse)
+- [Hasura](https://hasura.io/)
+- [MongoDB Change Streams](https://www.mongodb.com/resources/products/capabilities/change-streams)
+- [Appwrite Realtime](https://appwrite.io/docs/apis/realtime)
+- [Ably](https://ably.com/)

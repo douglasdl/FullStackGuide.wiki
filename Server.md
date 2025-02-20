@@ -43,6 +43,16 @@ Create the project "package.json" file:
 npm init -y
 ```
 
+
+### Choose one Transpiler
+- [nodemon](https://nodemon.io/)
+- [ts-node](https://typestrong.org/ts-node/)
+- [tsx](https://tsx.is/)
+
+### Choose one Compiler
+-[tsc](https://github.com/basarat/tsc#readme): deprecated
+-[tsup-node](https://tsup.egoist.dev/)
+
 ### Choose one Framework:
 
 | HTTP Server                       | MVC                             | Full-Stack MVC                      | REST API                         |

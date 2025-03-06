@@ -1,5 +1,25 @@
 # Mobile
 
+## Choose the technology
+
+### Native
+-iOS
+  - Objective-C
+  - Swift
+-Android
+  - Java
+  - Kotlin
+
+### Cross-Platform
+- [React Native](https://reactnative.dev/)
+- [Flutter](https://flutter.dev/)
+- [Lynx](https://lynxjs.org/)
+- [Ionic](https://ionicframework.com/)
+- [Kotlin Multiplatform](https://kotlinlang.org/docs/multiplatform.html)
+- [.NET MAUI](https://dotnet.microsoft.com/en-us/apps/maui)
+- [NativeScript](https://nativescript.org/)
+
+
 ## Create Expo App with Native Base
 ```sh
 expo init mobile --template @native-base/expo-template-typescript

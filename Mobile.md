@@ -3,10 +3,10 @@
 ## Choose the technology
 
 ### Native
--iOS
+#### iOS
   - Objective-C
   - Swift
--Android
+#### Android
   - Java
   - Kotlin
 
